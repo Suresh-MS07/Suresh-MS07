@@ -20,6 +20,7 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
 ```javascript
@@ -55,12 +56,11 @@ const suresh = {
 
 - 🎓 Pursuing MCA at **NIT Raipur**.
 - 💻 Passionate about building modern and scalable web applications.
-- 🤖 Exploring AI-powered products and intelligent solutions.
+- 🤖 Exploring AI-powered products.
 - 🧠 Practicing Data Structures and Algorithms.
 - 🌱 Learning System Design and Cloud Technologies.
-- 🤝 Interested in meaningful open-source collaborations.
+- 🤝 Interested in open-source collaborations.
 
----
 
 ## 🛠️ Tech Stack & Tools
 
