@@ -21,45 +21,29 @@
 ---
 
 
+
 ## 👨‍💻 About Me
 
-```javascript
-const suresh = {
-    name: "Suresh Mewada",
-    education: "MCA Student @ NIT Raipur",
-    role: "Full Stack MERN Developer",
+Hi there! I'm **Suresh Mewada**, an MCA student at **NIT Raipur** and a passionate Full Stack MERN Developer.
 
-    interests: [
-        "Full Stack Development",
-        "Artificial Intelligence",
-        "Open Source",
-        "Data Structures & Algorithms",
-        "System Design"
-    ],
+I love building modern, scalable and user-friendly web applications. I'm also exploring Artificial Intelligence and continuously improving my problem-solving skills.
 
-    currentlyWorkingOn: [
-        "Building MERN applications",
-        "Exploring AI-powered products",
-        "Improving problem-solving skills"
-    ],
+- 🎓 **Education:** MCA Student @ NIT Raipur
+- 💻 **Role:** Full Stack MERN Developer
+- 🌐 **Frontend:** React, Next.js, Tailwind CSS
+- ⚙️ **Backend:** Node.js, Express.js
+- 🗄️ **Database:** MongoDB, MySQL
+- 🧠 **Languages:** JavaScript, TypeScript, Java, C++, Python
+- 🤖 **Currently Exploring:** AI-powered applications
+- 🌱 **Learning:** System Design and Cloud Technologies
+- 🤝 **Interested In:** Open Source Contributions
 
-    techStack: {
-        frontend: ["React", "Next.js", "Tailwind CSS"],
-        backend: ["Node.js", "Express.js"],
-        database: ["MongoDB", "MySQL"],
-        languages: ["JavaScript", "TypeScript", "Java", "C++", "Python"]
-    },
+### 🎯 My Goal
 
-    motto: "Learn. Build. Improve. Repeat."
-};
-```
+To become a skilled software engineer by building impactful products, solving real-world problems and continuously learning new technologies.
 
-- 🎓 Pursuing MCA at **NIT Raipur**.
-- 💻 Passionate about building modern and scalable web applications.
-- 🤖 Exploring AI-powered products.
-- 🧠 Practicing Data Structures and Algorithms.
-- 🌱 Learning System Design and Cloud Technologies.
-- 🤝 Interested in open-source collaborations.
+**Learn. Build. Improve. Repeat. 🚀**
+
 
 
 ## 🛠️ Tech Stack & Tools
